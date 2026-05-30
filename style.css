@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30rem;
+  background-color: #f2f2f2b5;
+}
+.container {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+button {
+  padding: 10px 20px;
+  margin: 12px;
+  border: 1px solid grey;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover {
+  background-color: darkgray;
+  transform: scale(1.1);
+}
+#result {
+  margin-top: 20px;
+  color: burlywood;
+}
+.scoreboard {
+  background-color: rgb(219, 216, 211);
+  margin: 30px;
+  font-size: 18px;
+}
+#rock {
+  background-color: #dce0d9;
+}
+#paper {
+  background-color: #fbf6ef;
+}
+#scissors {
+  background-color: #ead7c3;
+}
